@@ -17,11 +17,19 @@ Guia para poder configurar, ejecutar la aplicación y crear un WAR a partir del 
 11. Ejecutamos el WAR.  
 
 
-**Pasos para clonar el repositorio desde Eclipse**
+**Pasos para clonar el repositorio desde Eclipse y crear WAR**
 
 1. Entrar al repositorio en donde esta el proyecto.
 2. Checar si el repositorio es el correcto.
 3. Dar clic en la opción "clone and download que esta del lado derecho en color verde.
 4. Copiamos el url del repositorio. 
 5. Abrimos eclipse.
- 
+6. Entramos a la opción importar.
+7. Elegimos la opción "clone from Git".
+8. Agregamos el url del repositorio que vamos a clonar.
+9. Le damos siguiente y finalizar 
+10.Una vez importado a Eclipse entramos a la opción archivo exportar.
+11. Seleccionamos la opción de Web Application.
+12. Seleccionamos el main del proyecto que se va a exportar.
+13. Agregamos un nombre y la ubicación en donde se guardara el WAR.
+14. Ejecutamos el WAR.  
