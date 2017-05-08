@@ -39,11 +39,11 @@ El recurso file se encargará de descargar y borrar archivos especificados en el
 
 Descarga los archivos por medio del método implementado en FileServiceImpl.getFile y el regreso de la vista DownloadView, parte del paquete utm.view.
 
-     * deleteFile:  Muestra errores en caso de que el archivo a borrar no exista de acuerdo al contenido solicitado. Para hacer esto, se debe crear una clase en el paquete utm.rest.exception llamada ResourceNotFoundException, que heredará las propiedades de RuntimeException y a su vez será manejado por la clase CustomExceptionHandler, que ya habría sido implementado en el paquete utm.rest.exception.
+      * deleteFile:  Muestra errores en caso de que el archivo a borrar no exista de acuerdo al contenido solicitado. Para hacer esto, se debe crear una clase en el paquete utm.rest.exception llamada ResourceNotFoundException, que heredará las propiedades de RuntimeException y a su vez será manejado por la clase CustomExceptionHandler, que ya habría sido implementado en el paquete utm.rest.exception.
 
 Ayuda a poder borrar los archivos de nuestra elección por medio del método implementado en FileServiceImpl.delete y el regreso del String, que contiene el nombre del archivo borrado y el HTTP response status ACCEPTED.
     
-     * uploadFile: Si el archivo que estamos subiendo es un archivo vacío debe enviarse un ResponseEntity con Status BAD_REQUEST. Al Subir el archivo por medio del método implementado en FileServiceImpl.uploadFile y regresar un ResponseEntity con status CREATED y el link del nuevo recurso en el Header Location.
+      * uploadFile: Si el archivo que estamos subiendo es un archivo vacío debe enviarse un ResponseEntity con Status BAD_REQUEST. Al Subir el archivo por medio del método implementado en FileServiceImpl.uploadFile y regresar un ResponseEntity con status CREATED y el link del nuevo recurso en el Header Location.
 
 
 **DirectoryRest:**
