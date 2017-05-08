@@ -12,7 +12,7 @@ La etapa de este proyecto es la versión final la cual esperamos que este correc
 
 El software es una aplicación web la cual funciona con un servidor si no, no podremos correr el software de la manera correcta 
 
-****Requerimientos:
+**Requerimientos:**
 * Eclipse IDE
 * Maven
 * Java JDK
