@@ -1,6 +1,5 @@
 **Guia**
  
-Guia para poder configurar, ejecutar la aplicación y crear un WAR a partir del código en el repositorio.
 
 **Paso para descargar el Github:**
 
