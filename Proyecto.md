@@ -20,6 +20,8 @@ El software es una aplicación web la cual funciona con un servidor si no, no po
 * Cuenta en GitHub.com
 * Framework Spring
 * Apache tomcat
+* Patron MVC
+* Servicios REST
 
 **Código creado en el proyecto**
 * Recurso file funcional
