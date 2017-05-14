@@ -3,8 +3,8 @@
 
 **Paso para descargar el Github:**
 
-1. Entrar al repositorio en donde esta el proyecto.
-2. Checar si el repositorio es el correcto.
+1. Entrar a la pagina donde esta el proyecto. (https://github.com/BraulioVazquez/Evidencia_JavaAvanzadaFinal)
+2. Checar donde esta el repositorio correcto.
 3. Dar clic en la opción "clone and download que esta del lado derecho en color verde.
 4. Lo puedes bajar como .zip.
 5. Lo puedes clonar con el url del repositorio. 
@@ -18,8 +18,8 @@
 
 **Pasos para clonar el repositorio desde Eclipse y crear WAR**
 
-1. Entrar al repositorio en donde esta el proyecto.
-2. Checar si el repositorio es el correcto.
+1. Entrar a la pagina donde esta el proyecto. (https://github.com/BraulioVazquez/Evidencia_JavaAvanzadaFinal)
+2. Checar donde esta el repositorio correcto.
 3. Dar clic en la opción "clone and download que esta del lado derecho en color verde.
 4. Copiamos el url del repositorio. 
 5. Abrimos eclipse.
