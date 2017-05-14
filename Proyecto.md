@@ -19,8 +19,9 @@ El software es una aplicación web la cual funciona con un servidor si no, no po
 * Git
 * Cuenta en GitHub.com
 * Framework Spring
+* Apache tomcat
 
-* Código creado en el proyecto 
+**Código creado en el proyecto**
 * Recurso file funcional
 * Recurso directory funcional
 * Recurso notify funcional
